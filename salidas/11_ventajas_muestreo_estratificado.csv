@@ -1,0 +1,5 @@
+Aspecto,Ventaja
+Representatividad,"Garantiza que cada Departamento esté representado según su peso, evitando sesgos de sub/ sobre-muestreo."
+Precisión,Reduce la varianza de las estimaciones dentro de cada estrato si son más homogéneos internamente.
+Comparabilidad,Facilita comparaciones entre estratos con tamaños controlados.
+Eficiencia,"Para un mismo tamaño de muestra total, puede lograr menor error que el muestreo aleatorio simple."
